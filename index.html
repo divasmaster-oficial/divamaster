@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIVAS MASTER — Beleza, Empreendedorismo e Transformação Feminina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- CABEÇALHO -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-logo" aria-label="DIVAS MASTER">
+        <img
+          src="https://i.ibb.co/j90gKpPZ/Log-tipo-Dourado-Diva-s-Master-1.png"
+          alt="Logotipo Dourado Diva's Master"
+          class="brand-logo-img"
+        />
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir ou fechar menu de navegação"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#banner-principal">Início</a>
+        <a href="#secao-01">História</a>
+        <a href="#secao-04">Empreender</a>
+        <a href="#secao-07">Cosméticos</a>
+        <a href="#rodape">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- FAIXA PROMOCIONAL COM LOOPING INFINITO -->
+  <div class="promo-strip" aria-label="Faixa promocional institucional">
+    <div class="promo-track" id="promoTrack">
+      <div class="promo-group">
+        <span class="promo-item" data-editable="true">DIVAS MASTER — EMPREENDEDORISMO FEMININO E BELEZA</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">POSICIONAMENTO, MENTORIA E NOVOS PROJETOS</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">COSMÉTICOS E PRODUTOS DE BELEZA</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">ACOMPANHE NO INSTAGRAM @DIVASMASTER E NO TIKTOK</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+      </div>
+      <div class="promo-group" aria-hidden="true">
+        <span class="promo-item" data-editable="true">DIVAS MASTER — EMPREENDEDORISMO FEMININO E BELEZA</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">POSICIONAMENTO, MENTORIA E NOVOS PROJETOS</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">COSMÉTICOS E PRODUTOS DE BELEZA</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+        <span class="promo-item" data-editable="true">ACOMPANHE NO INSTAGRAM @DIVASMASTER E NO TIKTOK</span>
+        <span class="promo-sep" aria-hidden="true"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BANNER PRINCIPAL CINEMATOGRÁFICO -->
+  <section class="hero-banner" id="banner-principal" aria-label="Banner principal institucional">
+    <div class="hero-media-side">
+      <video
+        class="hero-video has-media"
+        autoplay
+        muted
+        loop
+        playsinline
+        disablePictureInPicture
+        poster=""
+      >
+        <source src="hero-proprietaria.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-placeholder" aria-hidden="true">
+        <span>VÍDEO INSTITUCIONAL — LADO DIREITO</span>
+        <small>Verifique o arquivo em <code>hero-proprietaria.mp4</code></small>
+      </div>
+    </div>
+
+    <div class="hero-gradient-blend" aria-hidden="true"></div>
+
+    <div class="hero-content-wrap">
+      <div class="container">
+        <div class="hero-text-box">
+          <p class="hero-kicker" data-editable="true">BELEZA, EMPREENDEDORISMO &amp; TRANSFORMAÇÃO FEMININA</p>
+          <h1 class="hero-title">
+            <span class="title-white">UMA NOVA FASE</span>
+            <span class="title-gold">COM PROPÓSITO</span>
+          </h1>
+          <p class="hero-subtitle" data-editable="true">
+            Após dez anos de trajetória no mercado da beleza, ela transforma experiência e recomeço em mentoria, posicionamento feminino e cosméticos.
+          </p>
+          <span class="hero-signature">Divas Master</span>
+          <div class="hero-actions">
+            <a href="#secao-01" class="btn-gold">CONHECER A TRAJETÓRIA</a>
+            <button
+              type="button"
+              class="btn-sound-hero"
+              data-sound-target=".hero-video"
+              aria-pressed="false"
+              aria-label="Ativar ou desativar som da música no banner"
+            >
+              <span class="sound-label">Ativar Música</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 SEÇÕES PRINCIPAIS -->
+  <main class="sections-wrapper" id="secoes-principais">
+
+    <!-- SEÇÃO 01 [IMAGEM] — QUEM É ELA E OS 10 ANOS -->
+    <section class="dm-section theme-ivory layout-split reveal" id="secao-01" data-media-type="imagem" data-section-index="1">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-tag">Quem Está à Frente</span>
+          <h2 class="section-title" data-editable="true">
+            Dez anos construindo história e <span class="text-gold">autoridade na beleza</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            Por uma década, a Divas Master esteve presente no dia a dia de um shopping, acumulando vivência prática, escuta real e domínio do mercado. Hoje, a profissional por trás da marca inicia um novo capítulo focado em orientar outras mulheres a empreenderem com segurança.
+          </p>
+        </div>
+        <div class="media-frame frame-gold">
+          <img
+            src="https://i.ibb.co/m5qGpdv2/Retrato-Elegante-com-Vestido-Bord.png"
+            alt="Retrato elegante da empreendedora responsável pela Divas Master com vestido bordô"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 01 / 10</span>
+            <p>[Espaço Reservado para Imagem 01]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 02 [VÍDEO] — PAUSA PARA SAÚDE E RECONSTRUÇÃO CONSCIENTE -->
+    <section class="dm-section theme-burgundy layout-feature-video reveal" id="secao-02" data-media-type="video" data-section-index="2">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="section-tag">Recomeço &amp; Verdade</span>
+          <h2 class="section-title text-gold-bright" data-editable="true">
+            Encerrar um ciclo para reconstruir com mais força
+          </h2>
+          <p class="section-text text-gold-bright" data-editable="true">
+            Após encerrar o antigo salão no shopping e atravessar um período dedicado aos cuidados com a saúde, a reconstrução acontece passo a passo — unindo maturidade, clareza e propósito verdadeiro.
+          </p>
+        </div>
+        <div class="video-stage frame-gold">
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            disablePictureInPicture
+            class="media-asset has-media"
+          >
+            <source src="secao-02-ambiente-salao.mp4" type="video/mp4" />
+          </video>
+          <div class="media-slot">
+            <span class="slot-badge">VÍDEO 01 / 05</span>
+            <p>[Espaço Reservado para Vídeo 01]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 03 [IMAGEM] — TRANSIÇÃO E NOVO OLHAR PROFISSIONAL -->
+    <section class="dm-section theme-ivory layout-reverse reveal" id="secao-03" data-media-type="imagem" data-section-index="3">
+      <div class="container split-grid reverse">
+        <div class="section-copy">
+          <span class="section-tag">Reposicionamento</span>
+          <h2 class="section-title" data-editable="true">
+            A mesma essência, agora voltada a <span class="text-gold">multiplicar caminhos</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            A Divas Master deixa o formato tradicional de salão para se posicionar como marca pessoal, empreendedorismo feminino, mentoria e comercialização de cosméticos — levando experiência prática para quem quer crescer.
+          </p>
+        </div>
+        <div class="media-frame frame-double">
+          <img
+            src="imagem.seção.3.jpg"
+            alt="Profissional da Divas Master em ambiente de mentoria e empreendedorismo à mesa com caderno e caneta"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM SEÇÃO 03</span>
+            <p>[Espaço Reservado para Imagem da Seção 03]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 04 [IMAGEM] — EMPREENDEDORISMO FEMININO -->
+    <section class="dm-section theme-gold-mist layout-editorial-wide reveal" id="secao-04" data-media-type="imagem" data-section-index="4">
+      <div class="container">
+        <div class="editorial-card">
+          <div class="editorial-media media-frame">
+            <img
+              src="https://i.ibb.co/DDpwrwFV/Whats-App-Image-2026-12-02-at-01-47-36.jpg"
+              alt="Empreendedorismo feminino e presença da marca Divas Master"
+              class="media-asset has-media img-portrait-top"
+            />
+            <div class="media-slot">
+              <span class="slot-badge">IMAGEM 03 / 10</span>
+              <p>[Espaço Reservado para Imagem 03]</p>
+            </div>
+          </div>
+          <div class="editorial-body">
+            <span class="section-tag">Empreendedorismo Feminino</span>
+            <h2 class="section-title">
+              Mais espaço para mulheres que <span class="text-gold">querem construir o próprio negócio</span>
+            </h2>
+            <p class="section-text">
+              Apoiar outras mulheres a encontrarem seu lugar no mercado da beleza significa compartilhar <strong class="text-gold-dark">visão, postura e confiança</strong> para transformar sonho em atuação real.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 05 [IMAGEM] — TRAJETÓRIA, EQUIPE E HISTÓRIA -->
+    <section class="dm-section theme-burgundy layout-split reveal" id="secao-05" data-media-type="imagem" data-section-index="5">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-tag">Nossa Trajetória</span>
+          <h2 class="section-title text-gold-bright">
+            Uma história construída por <span class="text-gold">muitas mãos</span> e corações
+          </h2>
+          <p class="section-text text-gold-bright">
+            Nenhum grande sonho se realiza sozinho. Olhar para trás e lembrar de cada profissional, parceira e cliente que compartilhou o dia a dia do nosso salão é a prova de que a <strong class="text-gold">essência da Divas Master</strong> sempre foi sobre pessoas, colaboração e afeto.
+          </p>
+        </div>
+        <div class="media-frame frame-gold">
+          <img
+            src="https://i.ibb.co/BKvQSkFx/Gemini-Generated-Image-cjpz9qcjpz9qcjpz.jpg"
+            alt="Foto histórica da equipe e clientes no salão Divas Master"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">HISTÓRICO</span>
+            <p>[Espaço Reservado para Imagem Histórica]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 06 [IMAGEM] — LANÇAMENTO DIVA'S MASTER SUPREME CARE -->
+    <section class="dm-section theme-ivory layout-split reveal" id="secao-06" data-media-type="imagem" data-section-index="6">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-tag">Beleza com Propósito</span>
+          <h2 class="section-title">
+            O sonho saiu do papel com a <span class="text-gold">Diva's Master Supreme Care</span>
+          </h2>
+          <p class="section-text">
+            Uma linha criada para valorizar o cuidado com os cabelos e celebrar a beleza em cada detalhe. Mais do que vender, empreender aqui é construir algo com <strong class="text-gold-dark">identidade, coragem, propósito</strong> e vontade de fazer acontecer.
+          </p>
+        </div>
+        <div class="media-frame frame-gold">
+          <img
+            src="https://i.ibb.co/8gX2WZHt/Whats-App-Image-2026-12-02-at-14-11-26.jpg"
+            alt="Linha Diva's Master Supreme Care — Beleza com Propósito"
+            class="media-asset has-media"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 04 / 10</span>
+            <p>[Espaço Reservado para Imagem 04]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 07 [IMAGEM] — TIKTOK, TRAJETÓRIA E COSMÉTICOS -->
+    <section class="dm-section theme-gold-mist layout-centered-frame reveal" id="secao-07" data-media-type="imagem" data-section-index="7">
+      <div class="container narrow">
+        <div class="section-head centered">
+          <span class="section-tag">TikTok Divas Master</span>
+          <h2 class="section-title" data-editable="true">
+            Acompanhe de perto no <span class="text-gold">TikTok oficial</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            No TikTok, você acompanha a nova fase da Divas Master, conhece os cosméticos e produtos de beleza em demonstrações reais e fica por dentro dos conteúdos e novidades.
+          </p>
+        </div>
+        <div class="media-frame frame-double tall-aspect tiktok-frame">
+          <img
+            src="imagem.live.jpg"
+            alt="Profissional Divas Master sentada à mesa com microfone para lives e conteúdos no TikTok"
+            class="media-asset has-media img-portrait-top"
+          />
+          <a
+            href="https://www.tiktok.com/@master.030119?is_from_webapp=1&sender_device=pc"
+            id="tiktokSecao07Btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-tiktok-overlay"
+          >
+            <span>ACESSAR TIKTOK</span>
+          </a>
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 05 / 10</span>
+            <p>[Espaço Reservado para Imagem 05]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 08 [IMAGEM] — TIKTOK E DESCOBERTA DE PRODUTOS -->
+    <section class="dm-section theme-burgundy layout-feature-video reveal" id="secao-08" data-media-type="imagem" data-section-index="8">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="section-tag">TikTok &amp; Produtos</span>
+          <h2 class="section-title text-gold-bright" data-editable="true">
+            Cosméticos e descobertas no TikTok
+          </h2>
+          <p class="section-text text-gold-bright" data-editable="true">
+            No TikTok, a Divas Master apresenta os produtos de perto, compartilha demonstrações e ajuda você a conhecer cada item com confiança antes de escolher.
+          </p>
+        </div>
+        <div class="video-stage frame-gold">
+          <img
+            src="foto.seção.8.jpg"
+            alt="Profissional da Divas Master apresentando produto cosmético em estúdio para conteúdos no TikTok"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 06 / 10</span>
+            <p>[Espaço Reservado para Imagem 06]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 09 [IMAGEM] — INSTAGRAM @DIVASMASTER.OFICIAL -->
+    <section class="dm-section theme-ivory layout-reverse reveal" id="secao-09" data-media-type="imagem" data-section-index="9">
+      <div class="container split-grid reverse">
+        <div class="section-copy">
+          <span class="section-tag">Instagram @divasmaster.oficial</span>
+          <h2 class="section-title" data-editable="true">
+            Conexão diária, ideias e <span class="text-gold">inspiração contínua</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            O perfil @divasmaster.oficial reúne a evolução da marca, reflexões sobre crescimento profissional e novidades para mulheres que acompanham cada passo dessa fase.
+          </p>
+        </div>
+        <div class="media-frame frame-gold social-frame">
+          <img
+            src="imagem.instagram.jpg"
+            alt="Conteúdos e identidade da Divas Master no Instagram"
+            class="media-asset has-media img-portrait-top"
+          />
+          <a
+            href="https://www.instagram.com/divasmaster.oficial?jplx=N2RuZGJpbGhmM3R4"
+            id="instagramSecao09Btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-social-overlay"
+          >
+            <span>ACESSAR INSTAGRAM</span>
+          </a>
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 06 / 10</span>
+            <p>[Espaço Reservado para Imagem 06]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 10 [IMAGEM] — RECONHECIMENTO, TROFÉU E TRAJETÓRIA -->
+    <section class="dm-section theme-gold-mist layout-split reveal" id="secao-10" data-media-type="imagem" data-section-index="10">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-tag">Reconhecimento &amp; Trajetória</span>
+          <h2 class="section-title" data-editable="true">
+            Do salão à <span class="text-gold">Diva’s Master Supreme Care</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            Fechamos um ciclo e começamos uma nova história. Após anos empreendendo, acolhendo mulheres e construindo conquistas no Shopping Itaboraí Plaza, abrimos espaço para novos horizontes com a criação da minha própria marca de cosméticos: a Diva’s Master Supreme Care.
+          </p>
+          <p class="section-text" data-editable="true">
+            Não foi apenas mudar de fase, mas ampliar a visão empreendedora com identidade, propósito e fé. Mulher, não desista do seu propósito: com Deus na direção, uma Diva não anda sozinha — anda com o Mestre Jesus, e essa história está apenas começando.
+          </p>
+        </div>
+        <div class="media-frame frame-double trophy-frame-vertical">
+          <img
+            src="imagem.tesoura.jpg"
+            alt="Profissional da Divas Master segurando troféu de reconhecimento em sua trajetória"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM 07 / 10 • VERTICAL</span>
+            <p>[Espaço Reservado — Foto Vertical / Troféu]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 11 [IMAGEM] — INDEPENDÊNCIA E POSICIONAMENTO -->
+    <section class="dm-section theme-burgundy reveal" id="secao-independencia" data-media-type="imagem" data-section-index="11">
+      <div class="container split-grid">
+        <div class="media-frame frame-gold">
+          <img
+            src="imagem.seçao.11.jpg"
+            alt="Profissional da Divas Master em postura confiante para o tema de independência e posicionamento"
+            class="media-asset has-media img-portrait-top"
+          />
+          <div class="media-slot">
+            <span class="slot-badge">IMAGEM</span>
+            <p>[Espaço Reservado para Imagem]</p>
+          </div>
+        </div>
+        <div class="section-copy">
+          <span class="section-tag">Independência &amp; Posicionamento</span>
+          <h2 class="section-title text-gold-bright" data-editable="true">
+            Ocupar o seu espaço com <span class="text-gold">voz e autonomia</span>
+          </h2>
+          <p class="section-text text-gold-bright" data-editable="true">
+            Empreender na beleza é também construir autonomia financeira e clareza sobre o próprio valor — um movimento que a Divas Master incentiva com empatia e realismo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 12 [IMAGEM] — OPORTUNIDADES E COMERCIALIZAÇÃO DE COSMÉTICOS -->
+    <section class="dm-section theme-ivory layout-editorial-wide reveal" id="secao-12" data-media-type="imagem" data-section-index="12">
+      <div class="container">
+        <div class="editorial-card reverse-card">
+          <div class="editorial-media media-frame">
+            <img
+              src="imagem.seçao.12.jpg"
+              alt="Apresentação de cosméticos e oportunidades Divas Master"
+              class="media-asset has-media img-portrait-top"
+            />
+            <div class="media-slot">
+              <span class="slot-badge">IMAGEM 08 / 10</span>
+              <p>[Espaço Reservado para Imagem 08]</p>
+            </div>
+          </div>
+          <div class="editorial-body">
+            <span class="section-tag">Cosméticos &amp; Caminhos</span>
+            <h2 class="section-title" data-editable="true">
+              Beleza que aproxima e <span class="text-gold">abre novas portas</span>
+            </h2>
+            <p class="section-text" data-editable="true">
+              Conhecer os cosméticos da Divas Master é também conhecer uma proposta de trabalho feita para mulheres interessadas em beleza, cuidado e novas frentes de atuação.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 13 [VÍDEO 9:16] — COMERCIAL DO PRODUTO -->
+    <section class="dm-section theme-gold-mist layout-split reveal" id="secao-13" data-media-type="video" data-section-index="13">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-tag">Linha de Cosméticos</span>
+          <h2 class="section-title" data-editable="true">
+            Cuidado, presença e <span class="text-gold">resultado no dia a dia</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            Conheça de perto o produto da Divas Master, pensado para valorizar o cuidado diário com qualidade, identidade e a assinatura de quem construiu a marca na prática.
+          </p>
+        </div>
+        <div class="media-frame frame-gold video-frame-clean video-vertical-9-16">
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            disablePictureInPicture
+            class="media-asset has-media"
+          >
+            <source src="video.seçao.13.mp4" type="video/mp4" />
+          </video>
+          <div class="media-slot">
+            <span class="slot-badge">VÍDEO PRODUTO 9:16 • SEÇÃO 13</span>
+            <p>[Espaço Reservado — Comercial do Produto]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 14 [REDES SOCIAIS CLICÁVEIS] — CONVITE E CONEXÃO -->
+    <section class="dm-section theme-burgundy reveal" id="secao-14" data-media-type="social-grid" data-section-index="14">
+      <div class="container">
+        <div class="section-copy text-center" style="max-width: 780px; margin: 0 auto 40px;">
+          <span class="section-tag">Confiança &amp; Propósito</span>
+          <h2 class="section-title text-gold-bright">
+            Uma marca feita de <span class="text-gold">gente real, vivência e verdade</span>
+          </h2>
+          <p class="section-text text-gold-bright">
+            Mais do que uma vitrine, a Divas Master é o reflexo de quem escolheu recomeçar sem abrir mão da própria história — e o convite para você acompanhar de perto cada passo, bastidor e conquista nas nossas redes.
+          </p>
+        </div>
+
+        <div class="dm-social-cards-grid">
+          <!-- INSTAGRAM -->
+          <a
+            href="https://www.instagram.com/divasmaster.oficial?avpt=N2RuZGJpbGhmM3R4"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="dm-social-card"
+            aria-label="Acessar o Instagram da Divas Master"
+          >
+            <div class="dm-social-card-media">
+              <img
+                src="Ícone.Instagram.Dourado.em.Preto.Luxuoso.png"
+                alt="Instagram Divas Master (@divasmaster.oficial)"
+                class="dm-social-card-img"
+              />
+            </div>
+            <div class="dm-social-card-body">
+              <span class="dm-social-label">Instagram</span>
+              <strong class="dm-social-cta">Acompanhar bastidores &rarr;</strong>
+            </div>
+          </a>
+
+          <!-- FACEBOOK -->
+          <a
+            href="https://www.facebook.com/share/1JtApjxVoW/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="dm-social-card"
+            aria-label="Acessar o Facebook da Divas Master"
+          >
+            <div class="dm-social-card-media">
+              <img
+                src="Emblema.Facebook.Dourado.Premium.png"
+                alt="Facebook Divas Master"
+                class="dm-social-card-img"
+              />
+            </div>
+            <div class="dm-social-card-body">
+              <span class="dm-social-label">Facebook</span>
+              <strong class="dm-social-cta">Conectar com a comunidade &rarr;</strong>
+            </div>
+          </a>
+
+          <!-- TIKTOK -->
+          <a
+            href="https://www.tiktok.com/@master.030119?_r=1&_t=ZS-9BvH5Ysa212"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="dm-social-card"
+            aria-label="Acessar o TikTok da Divas Master (@master.030119)"
+          >
+            <div class="dm-social-card-media">
+              <img
+                src="Ícone.TikTok.Dourado.Luxuoso.png"
+                alt="TikTok Divas Master (@master.030119)"
+                class="dm-social-card-img"
+              />
+            </div>
+            <div class="dm-social-card-body">
+              <span class="dm-social-label">TikTok</span>
+              <strong class="dm-social-cta">Ver conteúdos em vídeo &rarr;</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+   <!-- SEÇÃO 15 [VÍDEO 16:9] — ENCERRAMENTO E AGRADECIMENTO -->
+    <section class="dm-section theme-ivory layout-split reveal" id="secao-15" data-media-type="video" data-section-index="15">
+      <div class="container split-grid">
+        <div class="media-frame frame-gold dm-video-16x9-frame">
+          <video
+            src="agradecimento-divas-master.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            disablePictureInPicture
+            preload="auto"
+            class="media-asset has-media img-portrait-top"
+          >
+            <source src="agradecimento-divas-master.mp4" type="video/mp4" />
+          </video>
+          <div class="media-slot">
+            <span class="slot-badge">VÍDEO FINAL • 16:9</span>
+            <p>[Espaço Reservado para Vídeo de Agradecimento]</p>
+          </div>
+        </div>
+
+        <div class="section-copy">
+          <span class="section-tag">Gratidão &amp; Encerramento</span>
+          <h2 class="section-title" data-editable="true">
+            Muito obrigado por fazer parte <span class="text-gold">dessa história</span>
+          </h2>
+          <p class="section-text" data-editable="true">
+            Cada passo dado até aqui só ganhou sentido porque existiram pessoas que acreditaram, caminharam junto e confiaram no nosso propósito. Seguimos em frente com <strong class="text-gold-dark">gratidão, verdade e portas abertas</strong> para o que vem pela frente.
+          </p>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- RODAPÉ COMPLETO -->
+  <footer class="site-footer" id="rodape">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#topo" class="brand-logo footer-logo" aria-label="DIVAS MASTER">
+          <img
+            src="https://i.ibb.co/j90gKpPZ/Log-tipo-Dourado-Diva-s-Master-1.png"
+            alt="Logotipo Dourado Diva's Master"
+            class="brand-logo-img footer-logo-img"
+          />
+        </a>
+        <p class="footer-about" data-editable="true">
+          Divas Master — Beleza, empreendedorismo feminino, desenvolvimento, mentorias e cosméticos.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contatos</h3>
+        <ul class="footer-list">
+          <li>
+            <strong>E-mail:</strong>
+            <a href="mailto:divasmaster25@gmail.com" data-editable="true">divasmaster25@gmail.com</a>
+          </li>
+          <li>
+            <strong>Telefone:</strong>
+            <a href="https://wa.me/5521983289120" target="_blank" rel="noopener noreferrer" data-editable="true">+55 21 98328-9120</a>
+          </li>
+          <li>
+            <strong>Localização:</strong>
+            <span data-editable="true">Rio de Janeiro — Rio de Janeiro, RJ</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Redes &amp; Canais</h3>
+        <ul class="footer-list">
+          <li>
+            <a href="https://www.instagram.com/divasmaster.oficial?avpt=N2RuZGJpbGhmM3R4" id="instagramLink" target="_blank" rel="noopener noreferrer" data-editable="true">
+              Instagram — @divasmaster.oficial
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@master.030119?_r=1&_t=ZS-9BvH5Ysa212" id="tiktokLink" target="_blank" rel="noopener noreferrer" data-editable="true">
+              TikTok — @master.030119
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/share/1JtApjxVoW/" id="facebookLink" target="_blank" rel="noopener noreferrer" data-editable="true">
+              Facebook — Divas Master
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navegação</h3>
+        <ul class="footer-list">
+          <li><a href="#banner-principal">Início</a></li>
+          <li><a href="#secao-01">História &amp; Trajetória</a></li>
+          <li><a href="#secao-07">Cosméticos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom footer-bottom-flex">
+      <p>© <span id="anoAtual"></span> DIVAS MASTER. <span data-editable="true">Todos os direitos reservados.</span></p>
+      <p class="footer-credit">
+        Desenvolvido por
+        <a
+          href="https://wa.me/5521972056744?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Divas%20Master%20e%20falei%20com%20a%20Precision%20Digital."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-credit-link"
+        >
+          Precision Digital
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- BARRA FLUTUANTE DE EDIÇÃO RÁPIDA PARA TESTES NO NAVEGADOR -->
+  <div class="editor-toolbar" id="editorToolbar">
+    <button type="button" class="editor-btn" id="toggleEditBtn">Editar Textos</button>
+    <button type="button" class="editor-btn editor-btn-ghost" id="resetEditBtn" title="Restaurar textos originais">Restaurar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
