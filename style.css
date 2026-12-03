@@ -1048,16 +1048,24 @@ button {
 @media (max-width: 960px) {
   .hero-media-side {
     width: 100%;
-    opacity: 0.36;
+    opacity: 0.85;
+  }
+
+  .hero-video {
+    object-position: center 15%;
   }
 
   .hero-gradient-blend {
     background: linear-gradient(
       180deg,
-      rgba(27, 4, 10, 0.88) 0%,
-      rgba(43, 7, 17, 0.78) 55%,
-      rgba(27, 4, 10, 0.94) 100%
+      rgba(27, 4, 10, 0.72) 0%,
+      rgba(43, 7, 17, 0.42) 45%,
+      rgba(27, 4, 10, 0.78) 100%
     );
+  }
+
+  .hero-text-box {
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
   }
 
   .split-grid,
