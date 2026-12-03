@@ -947,7 +947,7 @@ button {
    ========================================================================== */
 @media (max-width: 960px) {
   .hero-banner {
-    min-height: 620px;
+    min-height: 580px;
     align-items: flex-end;
     overflow: hidden;
   }
@@ -965,55 +965,55 @@ button {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 62% 14%;
-    transform: scale(1.06);
-    transform-origin: center top;
+    object-position: 78% 14%;
+    transform: scale(1.22);
+    transform-origin: 78% 14%;
     opacity: 1;
   }
 
   .hero-gradient-blend {
-    background: linear-gradient(
-      180deg,
-      rgba(27, 4, 10, 0.04) 0%,
-      rgba(27, 4, 10, 0.12) 34%,
-      rgba(27, 4, 10, 0.82) 64%,
-      rgba(22, 3, 8, 0.96) 100%
-    );
+    display: none;
   }
 
   .hero-content-wrap {
-    padding: 32px 0 44px;
+    padding: 20px 0 28px;
   }
 
   .hero-text-box {
     max-width: 100%;
-    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+    background: rgba(36, 6, 14, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(200, 157, 76, 0.42);
+    border-radius: 14px;
+    padding: 18px 18px 20px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
   }
 
   .hero-kicker {
-    font-size: 0.72rem;
-    margin-bottom: 8px;
+    font-size: 0.68rem;
+    margin-bottom: 6px;
   }
 
   .hero-title {
-    font-size: clamp(2rem, 8.2vw, 2.7rem);
-    margin-bottom: 10px;
-  }
-
-  .hero-subtitle {
-    font-size: 0.94rem;
-    line-height: 1.45;
+    font-size: clamp(1.85rem, 7.6vw, 2.45rem);
     margin-bottom: 8px;
   }
 
+  .hero-subtitle {
+    font-size: 0.9rem;
+    line-height: 1.42;
+    margin-bottom: 6px;
+  }
+
   .hero-signature {
-    font-size: 1.25rem;
-    margin-bottom: 16px;
+    font-size: 1.15rem;
+    margin-bottom: 14px;
   }
 
   .btn-gold {
-    padding: 12px 22px;
-    font-size: 0.78rem;
+    padding: 11px 20px;
+    font-size: 0.76rem;
   }
 
   .split-grid,
