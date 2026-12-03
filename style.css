@@ -268,7 +268,8 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.92;
+  object-position: center 15%;
+  opacity: 0.94;
 }
 
 .hero-video-placeholder {
@@ -321,7 +322,7 @@ button {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold-light);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .hero-title {
@@ -329,7 +330,7 @@ button {
   font-size: clamp(2.4rem, 4.8vw, 4rem);
   line-height: 1.08;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .hero-title .title-white {
@@ -344,9 +345,9 @@ button {
 
 .hero-subtitle {
   font-size: 1.05rem;
-  color: rgba(250, 246, 240, 0.88);
+  color: rgba(250, 246, 240, 0.9);
   max-width: 520px;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .hero-signature {
@@ -355,7 +356,7 @@ button {
   font-style: italic;
   font-size: 1.45rem;
   color: var(--gold-light);
-  margin-bottom: 28px;
+  margin-bottom: 24px;
 }
 
 .hero-actions {
@@ -386,33 +387,6 @@ button {
   transform: translateY(-2px);
   filter: brightness(1.05);
   box-shadow: 0 14px 30px rgba(200, 157, 76, 0.28);
-}
-
-.btn-sound-hero {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 13px 20px;
-  border-radius: 4px;
-  border: 1px solid rgba(200, 157, 76, 0.72);
-  background: rgba(33, 5, 13, 0.58);
-  color: #F5E6C8;
-  font-family: "DM Sans", sans-serif;
-  font-size: 0.84rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  transition: all 0.25s ease;
-}
-
-.btn-sound-hero:hover,
-.btn-sound-hero.is-unmuted {
-  background: rgba(200, 157, 76, 0.22);
-  border-color: #DFBA74;
-  color: #FFFFFF;
 }
 
 /* ==========================================================================
@@ -538,7 +512,7 @@ button {
 }
 
 /* ==========================================================================
-   MOLDURAS DE MÍDIA, SLOTS RESERVADOS E BOTÃO DE SOM EM VÍDEO
+   MOLDURAS DE MÍDIA E SLOTS RESERVADOS
    ========================================================================== */
 .media-frame {
   position: relative;
@@ -632,38 +606,6 @@ button {
   border-radius: 999px;
   background: var(--bg-burgundy);
   color: var(--gold-light);
-}
-
-.btn-sound-overlay {
-  position: absolute;
-  right: 14px;
-  bottom: 14px;
-  z-index: 5;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 15px;
-  border-radius: 999px;
-  border: 1px solid rgba(232, 194, 122, 0.75);
-  background: rgba(33, 5, 13, 0.78);
-  color: #F7E8CA;
-  font-family: "DM Sans", sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
-  transition: transform 0.2s ease, background 0.25s ease, border-color 0.25s ease;
-}
-
-.btn-sound-overlay:hover,
-.btn-sound-overlay.is-unmuted {
-  transform: translateY(-1px);
-  background: rgba(200, 157, 76, 0.92);
-  border-color: #F5E6C8;
-  color: #21050D;
 }
 
 /* ==========================================================================
@@ -1001,71 +943,72 @@ button {
 }
 
 /* ==========================================================================
-   BARRA FLUTUANTE DE EDIÇÃO RÁPIDA
-   ========================================================================== */
-.editor-toolbar {
-  position: fixed;
-  left: 18px;
-  bottom: 18px;
-  z-index: 950;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(36, 6, 14, 0.92);
-  padding: 8px;
-  border-radius: 999px;
-  border: 1px solid rgba(200, 157, 76, 0.45);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-  backdrop-filter: blur(8px);
-}
-
-.editor-btn {
-  padding: 8px 14px;
-  border-radius: 999px;
-  border: none;
-  background: linear-gradient(135deg, var(--gold-light), var(--gold));
-  color: #21050D;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.editor-btn-ghost {
-  background: transparent;
-  color: var(--gold-light);
-  border: 1px solid rgba(232, 194, 122, 0.4);
-}
-
-[data-editable="true"].is-editing {
-  outline: 2px dashed var(--gold-light);
-  outline-offset: 4px;
-  border-radius: 4px;
-}
-
-/* ==========================================================================
    RESPONSIVIDADE
    ========================================================================== */
 @media (max-width: 960px) {
+  .hero-banner {
+    min-height: 620px;
+    align-items: flex-end;
+  }
+
   .hero-media-side {
     width: 100%;
-    opacity: 0.85;
+    height: 100%;
+    opacity: 1;
   }
 
   .hero-video {
-    object-position: center 15%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 68% 15%;
+    transform: translateX(6%);
+    opacity: 1;
   }
 
   .hero-gradient-blend {
     background: linear-gradient(
       180deg,
-      rgba(27, 4, 10, 0.72) 0%,
-      rgba(43, 7, 17, 0.42) 45%,
-      rgba(27, 4, 10, 0.78) 100%
+      rgba(27, 4, 10, 0.05) 0%,
+      rgba(27, 4, 10, 0.14) 36%,
+      rgba(27, 4, 10, 0.78) 68%,
+      rgba(22, 3, 8, 0.94) 100%
     );
   }
 
+  .hero-content-wrap {
+    padding: 32px 0 44px;
+  }
+
   .hero-text-box {
-    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+    max-width: 100%;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+  }
+
+  .hero-kicker {
+    font-size: 0.72rem;
+    margin-bottom: 8px;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 8.2vw, 2.7rem);
+    margin-bottom: 10px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.94rem;
+    line-height: 1.45;
+    margin-bottom: 8px;
+  }
+
+  .hero-signature {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+  }
+
+  .btn-gold {
+    padding: 12px 22px;
+    font-size: 0.78rem;
   }
 
   .split-grid,
